@@ -31,8 +31,12 @@ def init():
     boy = Boy()
 
 
+
     global grass
     grass = Grass()
+
+    zombies = [Zombie() for _ in range(4)]
+    game_world.add_objects(zombies, 1)
 
 
     balls = [Ball(random.randint(100, 1700), 60, 0) for i in range(30)]
