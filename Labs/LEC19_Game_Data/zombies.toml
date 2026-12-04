@@ -1,0 +1,27 @@
+[[zombies]]
+name = "Nayeon"
+loc_no = 0
+
+[[zombies]]
+name = "Jeongyeon"
+loc_no = 1
+
+[[zombies]]
+name = "Momo"
+loc_no = 2
+
+[[zombies]]
+name = "Sana"
+loc_no = 3
+
+[[zombies]]
+name = "Jihyo"
+loc_no = 4
+
+[[zombies]]
+name = "Mina"
+loc_no = 5
+
+[[zombies]]
+name = "Dahyun"
+loc_no = 6
